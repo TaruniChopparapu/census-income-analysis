@@ -1,0 +1,8 @@
+segment,n,pct_high_income,avg_age,avg_weeks_worked,avg_wage_per_hr,pct_married,pct_has_capital,avg_dividends,mode_sex,mode_education,mode_class_of_worker,mode_major_industry_code
+0,15024,0.017,64.94,9.313,19.769,0.005,0.03,168.895,Female,High school graduate,Not in universe,Not in universe or children
+1,16767,0.034,35.866,26.045,43.633,0.933,0.004,5.537,Female,High school graduate,Private,Not in universe or children
+2,16781,0.216,48.51,35.443,79.07,0.921,0.006,1788.168,Female,Bachelors degree(BA AB BS),Private,Not in universe or children
+3,10265,0.306,45.689,41.57,84.449,0.843,1.0,470.259,Male,High school graduate,Private,Not in universe or children
+4,65002,0.067,41.626,42.37,112.958,0.884,0.0,0.0,Female,High school graduate,Private,Not in universe or children
+5,72065,0.002,17.655,3.507,6.716,1.0,0.0,0.555,Female,Children,Not in universe,Not in universe or children
+6,390,0.882,46.869,47.459,24.833,0.915,1.0,4861.033,Male,Bachelors degree(BA AB BS),Private,Medical except hospital
